@@ -18,12 +18,6 @@ Thumbs.db       # Windows
 *.bak           # Backups
 
 # -----------------------
-# Node.js (caso use depois)
-# -----------------------
-node_modules/   # Dependências não precisam ir para o GitHub
-package-lock.json
-
-# -----------------------
 # Outros arquivos que não precisam no repo
 # -----------------------
 .env            # Variáveis de ambiente / senhas
