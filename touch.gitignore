@@ -1,0 +1,29 @@
+# -----------------------
+# Sistema operacional
+# -----------------------
+.DS_Store       # MacOS
+Thumbs.db       # Windows
+
+# -----------------------
+# Editor / IDE
+# -----------------------
+.vscode/        # Configurações do VS Code
+*.code-workspace
+
+# -----------------------
+# Arquivos temporários
+# -----------------------
+*.log           # Logs de execução
+*.tmp           # Arquivos temporários
+*.bak           # Backups
+
+# -----------------------
+# Node.js (caso use depois)
+# -----------------------
+node_modules/   # Dependências não precisam ir para o GitHub
+package-lock.json
+
+# -----------------------
+# Outros arquivos que não precisam no repo
+# -----------------------
+.env            # Variáveis de ambiente / senhas
